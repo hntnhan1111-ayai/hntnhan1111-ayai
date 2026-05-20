@@ -38,10 +38,6 @@ I am a dedicated researcher specializing in Computer Vision and Natural Language
 ![RAG](https://img.shields.io/badge/RAG-informational?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23f05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%2361a2be.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-informational?style=for-the-badge&logo=streamlit&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-informational?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
 </div>
 
